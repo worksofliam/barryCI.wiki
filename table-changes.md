@@ -40,3 +40,7 @@ all: inventory.sql
   sed "s/BIN_LIB/$(BIN_LIB)/g" ./$*.sql
   system "RUNSQLSTM SRCSTMF('./$*.sql') COMMIT(*NONE)"
 ```
+
+---
+
+If you do not provide a library/schema when using `CREATE OR REPLACE`, it will use users current library - or QGPL if the current library is not set.
