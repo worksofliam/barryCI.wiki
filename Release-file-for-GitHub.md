@@ -2,7 +2,7 @@ After a successful build (and test), barryci can upload a release file (like a s
 
 It is possible to achieve this in a `makefile`.
 
-```
+```makefile
 release:
   @echo " -- Creating release. --"
   @echo " -- Creating save file. --"
