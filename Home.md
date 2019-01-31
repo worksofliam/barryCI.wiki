@@ -1,0 +1,9 @@
+![](https://raw.githubusercontent.com/WorksOfBarry/barryCI/master/views/public/barryci.svg)
+
+Welcome to the barryCI wiki.
+
+* [Setup file / barryci.json](./barryci-json)
+* [Unit test integration](./unit-tests)
+* [Release file for GitHub](./github-release)
+* [Handling table changes](./table-changes)
+* [Handling library lists](./library-lists)
