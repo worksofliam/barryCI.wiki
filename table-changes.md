@@ -8,7 +8,7 @@ Using `CREATE OR REPLACE TABLE` lets you consolidate the master definition of a 
 
 Suppose your original table was this basic INVENTORY table in an initial build.
 
-```
+```sql
 CREATE TABLE BIN_LIB/INVENTORY 
   (PARTNO   SMALLINT NOT NULL,
   DESCR    VARCHAR(24),
@@ -20,7 +20,7 @@ Perhaps over time, you have updated the column names to be more descriptive, cha
 
 Also consider that if you commit this, barryci might trigger a build, your build system (e.g. GNU Make) will run the statement, update the table and retain the data.
 
-```
+```sql
 CREATE OR REPLACE TABLE BIN_LIB/INVENTORY 
   (PART_NUMBER FOR PARTNO        SMALLINT NOT NULL,
   DESCRIPTION FOR DESCR         VARGRAPHIC(500) CCSID 1200,
@@ -32,7 +32,7 @@ CREATE OR REPLACE TABLE BIN_LIB/INVENTORY
 
 This is an example `makefile` which could implement this. We must replace a library variable with the library we are going to build in. We do this using `sed`.
 
-```
+```makefile
 BIN_LIB=DBTEST
 all: inventory.sql
 
