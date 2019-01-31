@@ -26,7 +26,7 @@ Each repo can optionally have a `barryci.json` file in the root which will defin
 
 #### Example
 
-```
+```json
 {
   "build": [{
     "command": "gmake",
