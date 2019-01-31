@@ -6,4 +6,4 @@ Welcome to the barryCI wiki.
 * [Unit test integration](./unit-tests)
 * [Release file for GitHub](./Release-file-for-GitHub)
 * [Handling table changes](./Handling-table-changes)
-* [Handling library lists](./library-lists)
+* [Handling library lists](./Handling-library-lists)
