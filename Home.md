@@ -4,6 +4,6 @@ Welcome to the barryCI wiki.
 
 * [Setup file / barryci.json](./Setup-file---barryci.json)
 * [Unit test integration](./unit-tests)
-* [Release file for GitHub](./github-release)
+* [Release file for GitHub](./Release-file-for-GitHub)
 * [Handling table changes](./table-changes)
 * [Handling library lists](./library-lists)
