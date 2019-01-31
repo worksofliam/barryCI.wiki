@@ -1,4 +1,9 @@
-Db2 for i provides the `ON REPLACE` syntax, which allows for table columns to be updated without the loss of data and without maintaining alter statements. This information can be found on the [Db2 for i wiki](https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_73/sqlp/rbafyreplacetable.htm).
+Db2 for i provides the `ON REPLACE` syntax, which allows for table columns to be updated without the loss of data and without maintaining alter statements.
+
+Further information:
+
+* [Intro to `CREATE OR REPLACE`](https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_73/sqlp/rbafyreplacetable.htm).
+* [Enhancement announcement](https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/IBM%20i%20Technology%20Updates/page/Create%20OR%20REPLACE%20Table) (contains PTF information)
 
 ---
 
