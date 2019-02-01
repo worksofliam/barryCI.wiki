@@ -42,8 +42,8 @@ BIN_LIB=DBTEST
 all: inventory.sql
 
 %.sql:
-  sed "s/BIN_LIB/$(BIN_LIB)/g" ./$*.sql
-  system "RUNSQLSTM SRCSTMF('./$*.sql') COMMIT(*NONE)"
+	sed -i.bak "s/BIN_LIB/$(BIN_LIB)/g" ./$*.sql
+	system "RUNSQLSTM SRCSTMF('./$*.sql') COMMIT(*NONE)"
 ```
 
 ---
