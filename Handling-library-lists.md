@@ -1,6 +1,6 @@
 ## User profile job description
 
-When using the `system` command in a makefile, the default library list is whatever is setup for the user profile. This may be a job description which is setup on the user profile.
+When using the [`system` command](https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_73/rzahz/rzahzsystem.htm) in a `makefile`, the default library list is whatever is setup for the user profile. This may be a job description which is setup on the user profile.
 
 To accomplish a change to the library list for each build, you may create a new job description in the build (`CRTJOBD`) with an initial library list, and then change the user profile to use that new job description (`CHGUSRPRF`).
 
