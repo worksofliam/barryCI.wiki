@@ -1,4 +1,4 @@
-After a successful build (and test), barryci can upload a release file (like a savefile) to the GitHub repository. You can define the commands to run and what file to upload in your `barryci.json` file.
+After a successful build (and test), barryci can upload a release file (like a savefile) to the GitHub repository. You can define the commands to run and what file to upload in your [`barryci.json` file](./Setup-file---barryci.json).
 
 It is possible to achieve this in a `makefile`.
 
