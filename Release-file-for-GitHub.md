@@ -1,5 +1,21 @@
 After a successful build (and test), barryci can upload a release file (like a savefile) to the GitHub repository. You can define the commands to run and what file to upload in your [`barryci.json` file](./Setup-file---barryci.json).
 
+```
+{
+  "build": [{
+    "command": "gmake",
+    "args": ["BIN_LIB=ILEUSION"]
+  }],
+  "release": {
+    "post_commands": [{
+      "command": "gmake",
+      "args": ["release", "BIN_LIB=ILEUSION"]
+    }],
+    "upload_file": "./release/release.savf"
+  }
+}
+```
+
 It is possible to achieve this in a `makefile`.
 
 ```makefile
