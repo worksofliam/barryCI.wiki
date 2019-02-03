@@ -6,5 +6,6 @@ barryCI is a tool which allows you to implement some form of continuous integrat
 
 * [Setup file / barryci.json](./Setup-file---barryci.json)
 * [Release file for GitHub](./Release-file-for-GitHub)
+* [Release build on other system](./Release-build-on-other-system)
 * [Handling table changes](./Handling-table-changes)
 * [Handling library lists](./Handling-library-lists)
