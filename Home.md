@@ -2,7 +2,14 @@
 
 Welcome to the barryCI wiki.
 
-barryCI is a tool which allows you to implement some form of continuous integration for applications. While any operating system is supported, it mainly targets IBM i for deployment. barryCI is the tool that will automatically trigger builds for you based on GitHub events (or even setting up your own triggers with an API). barryCI also provides a realtime output log, unit tests and results pushed right back to your GitHub repositories.
+barryCI is a tool made for ILE projects using git+GitHub for source control to add continuous integration and continuous deployment to their stack. barryCI can automatically:
+
+* keep libraries up to date with their matching git branch, and
+* deploy changes to development, testing and production environments.
+* Display a dashboard with build and deployment statuses,
+* Let the developers see real time builds on their build servers.
+
+---
 
 * [Setup file / barryci.json](./Setup-file---barryci.json)
 * [Handling table changes](./Handling-table-changes)
