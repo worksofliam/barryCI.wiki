@@ -1,21 +1,21 @@
 Setup file
 
 Each repo can optionally have a `barryci.json` file in the root which will define what happens when build or release happens. This file contains one large JSON object, with smaller settings. There are three main attributes:
+    
+*   `focusBranch` is a string which, if defined, will only build the branch defined when a push is triggered. **This attribute is optional.**
+    
+    `"focusBranch": "master"`
 
-*   `test` contains an array of objects which define the commands to run for the build.
-    
-    `"build": [{"command": string, "args": string[]}, {"command": string, "args": string[]}]`
-    
 *   `build` is an object with what command to run for the unit tests to execute. If this attribute is provided, it will run after a successful build. **This attribute is optional but is required to run tests.**
     
-    `"test": {"command": string, "args": string[]}`
+    `"build": [{"command": string, "args": string[]}, {"command": string, "args": string[]}]`
     
 *   `release` contains more attributes to determine what happens when a release is made. **This attribute is optional but is required to create releases.**
     *   `do_build` determines whether to build before making a release. This attribute is optional and the default is `true`
         
         `"do_build": true`
         
-    *   `post_commands` is an array of objects which will run after the build and before the upload. This attribute is optional.
+    *   `post_commands` is an array of objects which will run after the build and before the upload. **This attribute is optional.**
         
         `"post_commands": [{"command": string, "args": string[]}, {"command": string, "args": string[]}]`
         
@@ -32,10 +32,6 @@ Each repo can optionally have a `barryci.json` file in the root which will defin
     "command": "gmake",
     "args": ["BIN_LIB=ILEUSION"]
   }],
-  "test": {
-    "command": "gmake",
-    "args": ["tests"]
-  },
   "release": {
     "post_commands": [{
       "command": "gmake",
