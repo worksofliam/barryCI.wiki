@@ -101,3 +101,23 @@ Each repo can optionally have a `barryci.json` file in the root which will defin
   }
 }
 ```
+
+---
+
+### Variables
+
+In your `barryci.json` file, you can use the following variables in your commands:
+
+* `&branch-short` for the first three characters of the branch you are building.
+* `&branch` for the full name of the branch.
+
+This can be useful for building and maintaining different branches in to specific libraries:
+
+```
+{
+  "build": [{
+    "command": "gmake",
+    "args": ["-B", "BIN_LIB=PROD_&branch-short"]
+  }]
+}
+```
