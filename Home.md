@@ -12,7 +12,7 @@ barryCI is a tool made for ILE projects using git+GitHub for source control to a
 ---
 
 * [Installation](./Installation)
-* [Setup file / barryci.json](./Setup-file---barryci.json)
+* [Setup file / barryci.json](./Setup-file-barryci.json)
 * [Handling table changes](./Handling-table-changes)
 * [Handling library lists](./Handling-library-lists)
 * [Release file for GitHub](./Release-file-for-GitHub)
