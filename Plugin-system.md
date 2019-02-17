@@ -10,14 +10,14 @@ Here is a list of events (which would be the name of the method in your class) w
 
 * `constructor()` - this is a good place to setup any default configs for your plugin.
 * `load({express})` - called when the plugin is loaded after it has been initialized. An object with the express object is passed so your plugin can create callable APIs.
-* `preClone({appInfo})` - called before a clone happens.
-* `postClone({appInfo})` - called after the clone
-* `preBuild({appInfo})` - called before the build
-* `postBuild({appInfo, stderr})` - called after a build. If `stderr` is undefined, build was successful.
+* `preClone({buildInfo})` - called before a clone happens.
+* `postClone({buildInfo})` - called after the clone
+* `preBuild({buildInfo})` - called before the build
+* `postBuild({buildInfo, stderr})` - called after a build. If `stderr` is undefined, build was successful.
 
 ### Classes
 
-* [`AppInfo`](https://github.com/worksofbarry/barryCI/blob/plugin/src/classes/AppInfo.js)
+* [`buildInfo`](https://github.com/worksofbarry/barryCI/blob/plugin/src/classes/BuildInfo.js)
 
 ---
 
@@ -46,7 +46,7 @@ module.exports = class IntroPlugin {
     var app = object.express;
     app.get('/hello', await function(req, res) {
       res.json({text: 'hello'});
-      //await cicd.build_event(appInfo);
+      //await cicd.build_event(buildInfo);
     })
   }
 }
