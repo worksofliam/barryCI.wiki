@@ -4,6 +4,12 @@ Plugins will sit inside the plugins folder, which is created on startup if it do
 
 ---
 
+### Required fields
+
+Each plugin requires the following fields in their plugin class:
+
+* `name` for the name of their plugin.
+
 ### Events
 
 Here is a list of events (which would be the name of the method in your class) which will be triggered. All methods can be `async` functions.
@@ -23,31 +29,30 @@ Here is a list of events (which would be the name of the method in your class) w
 
 ### Example
 
-If your plugin needs to store configuration, use the the `plugins` attribute in the barryCI config.
+If your plugin needs to store configuration, use the `plugins` attribute in the barryCI config. barryCI 2 has UI to edit configuration stored in the global config file.
 
 ```
 var Config = require('../src/appConfig');
-var config = Config.dataSet.plugins;
+var data = Config.dataSet.plugins;
 
 var cicd = require('../src/cicd');
 
-module.exports = class IntroPlugin {
+module.exports = class SimpleBuildPlugin {
   constructor() {
-    this.name = 'IntroPlugin';
-    console.log('Hello from ' + this.name);
+    this.name = 'SimpleConfig';
 
-    if (config[this.name] === undefined) {
-      //config[this.name] = {test: 1234};
-      //Config.save();
-    }
+    console.log(this.name + ' loaded.');
   }
 
   async load(object) {
-    var app = object.express;
-    app.get('/hello', await function(req, res) {
-      res.json({text: 'hello'});
-      //await cicd.build_event(buildInfo);
-    })
+    if (data[this.name] === undefined) {
+      data[this.name] = {
+        name: 'Barry',
+        age: '21'
+      };
+      
+      await Config.save();
+    }
   }
 }
 ```
