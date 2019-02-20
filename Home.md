@@ -17,3 +17,7 @@ barryCI is a tool made for ILE projects using git+GitHub for source control to a
 * [Handling library lists](./Handling-library-lists)
 * [Release file for GitHub](./Release-file-for-GitHub)
 * [Release build on other system](./Release-build-on-other-system)
+
+---
+
+Note. The wiki is under a lot of changes will the next version of barryCI is rolled out.
