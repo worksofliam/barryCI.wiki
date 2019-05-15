@@ -1,4 +1,4 @@
-barryCI (version 2) will consist of a stripped down version of barryCI with plugins added on top. barryCI 1 had the GitHub integration built-in. barryCI 2 will have the GitHub integration separated into a plugin.
+barryCI (**version 2**) will consist of a stripped down version of barryCI with plugins added on top. barryCI 1 had the GitHub integration built-in. barryCI 2 will have the GitHub integration separated into a plugin.
 
 Plugins will sit inside the plugins folder, which is created on startup if it does not exist. Each plugin is a single class and will be pulled in when barryCI starts up.
 
