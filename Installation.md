@@ -1,6 +1,7 @@
 ### Installation
 
 1. `git clone https://github.com/WorksOfBarry/barryCI.git` to get the source.
+   * for SSH: `git clone git@github.com:worksofbarry/barryCI.git`
 2. `npm i` to install the dependencies.
 3. `node index` and then `Control+C` to stop the app. This will generate `config.json`.
 
