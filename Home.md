@@ -14,7 +14,7 @@ barryCI is a tool made for ILE projects using git+GitHub for source control to a
 * [Installation](./Installation)
 * [Setup file / barryci.json](./Setup-file-barryci.json)
 * [Handling table changes](./Handling-table-changes)
-* [Handling library lists](./Handling-library-lists)
+* [Handling library lists](https://worksofbarry.github.io/rpg-git-book/6-buildtool#handling-library-lists-in-gnu-make)
 * [Release file for GitHub](./Release-file-for-GitHub)
 * [Release build on other system](./Release-build-on-other-system)
 
